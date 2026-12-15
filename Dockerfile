@@ -1,5 +1,5 @@
 # Pinned by tag and multi-arch index digest; bump both together.
-FROM docker.io/maximhq/bifrost:v2.3.1@sha256:fe323e244998e1a40b87be87f60d023746eae40dd69baae8f7f42728a5e16149
+FROM docker.io/maximhq/bifrost:v2.8.0@sha256:0aabbad1f76822d03071470fc1fdd05957392f5568080b74410f5a852123afc5
 
 # Caddy fronts Bifrost on the container port: it permission-gates the cross-app
 # service interface and limits it to the inference API, and sends the web UI to
